@@ -59,7 +59,7 @@ header p {
 .related {
   list-style: none;
 }
-.main-headers {
+.main-header {
   background-color: #f7f7f7;
 }
 aside {
@@ -82,7 +82,7 @@ a {
 }
 /* co  van de */
 a:visited {
-  color: #88ad10;
+  color: #1098ad;
 }
 a:hover {
   color: orangered;
