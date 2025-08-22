@@ -1,0 +1,95 @@
+body {
+  font-family: sans-serif;
+  color: #444;
+  border-top: 10px solid #1098ad;
+}
+h1,
+h2,
+h3 {
+  color: #1098ad;
+}
+h1 {
+  font-size: 26px;
+  text-transform: uppercase;
+  /* dùng để viết hoa tất cả chữ cái */
+  font-style: italic;
+  /* dùng để in nghiên các chữ  */
+}
+h2 {
+  font-size: 40px;
+}
+h3 {
+  font-size: 30px;
+}
+h4 {
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  /* định tiêu đề ra giữa trang */
+}
+p {
+  font-size: 22px;
+  line-height: 1.5;
+  /* định dạng chiều cao của các dòng trong p */
+}
+li {
+  font-size: 20px;
+}
+/* footer p {
+  font-size: 16px;
+} */
+header p {
+  font-style: italic;
+}
+#author {
+  font-style: italic;
+  font-size: 18px;
+}
+#Copyright {
+  font-size: 16px;
+}
+.relted-author {
+  font-size: 18px;
+  font-weight: bold;
+}
+/* ul {
+  list-style: none;
+} */
+/* cách xóa các dấu đầu dòng */
+.related {
+  list-style: none;
+}
+.main-headers {
+  background-color: #f7f7f7;
+}
+aside {
+  background-color: #f7f7f7;
+  border-top: 5px solid #1098ad;
+  border-bottom: 5px solid #1098ad;
+}
+li:first-child {
+  font-weight: bold;
+}
+li:last-child {
+  font-style: italic;
+}
+li:nth-child(even) {
+  /* color: red; */
+}
+a {
+  color: #1098ad;
+  text-decoration: none;
+}
+/* co  van de */
+a:visited {
+  color: #88ad10;
+}
+a:hover {
+  color: orangered;
+  font-weight: bold;
+  text-decoration: underline dotted orangered;
+}
+a:active {
+  background-color: black;
+  font-style: italic;
+}
